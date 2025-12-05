@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+body {
+    background:#222;
+    text-align:center;
+    color:#fff;
+}
+h1 {
+    margin:20px 0;
+    font-size:40px;
+    letter-spacing: 3px;
+
+}
+.container {
+    width: 310px;
+    height: 310px;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: repeat(3,100px);
+    grid-gap:5px;
+}
+.cell {
+    width:100px;
+    height:100px;
+    background: #444;
+    font-size:60px;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+.cell:hover {
+    background:#555;
+}
+.btn {
+    padding: 12px 30px;
+    margin-top: 20px;
+    border: none;
+    background: #03a9f4;
+    color:#000;
+    font-size: 18px;
+    border-radius: 6px;
+    cursor:pointer;
+}
+.btn:hover {
+    background:#0288d1;
+
+}
+#statusText {
+    margin-top:240px;
+    font-size: 24px;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Orbitron", sans-serif;
+}
+
+body {
+  background: #0a0f1f;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #00eaff;
+  padding:20px;
+}
+
+.game-container {
+  text-align: center;
+  background: rgba(0, 0, 0, 0.3);
+  padding: 30px;
+  border-radius: 20px;
+  border: 2px solid #00eaff;
+  box-shadow: 0 0 20px #00eaff;
+}
+
+#statusText {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-shadow: 0 0 10px #00eaff;
+}
+
+.cell-container {
+  display: grid;
+  grid-template-columns: repeat(3, 90px);
+  grid-gap: 12px;
+}
+
+.cell {
+  width: 90px;
+  height: 90px;
+  background: #111827;
+  border: 2px solid #00eaff;
+  border-radius: 12px;
+  font-size: 40px;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.25s;
+  color: #00eaff;
+  text-shadow: 0 0 10px #00eaff;
+}
+
+.cell:hover {
+  background: #00eaff33;
+  transform: scale(1.08);
+}
+
+#restartBtn {
+  margin-top: 25px;
+  padding: 10px 30px;
+  font-size: 20px;
+  font-weight: 700;
+  border: 2px solid #00eaff;
+  background: transparent;
+  border-radius: 12px;
+  color: #00eaff;
+  cursor: pointer;
+  text-shadow: 0 0 10px #00eaff;
+  box-shadow: 0 0 10px #00eaff;
+  transition: 0.3s;
+}
+
+#restartBtn:hover {
+  background: #00eaff;
+  color: #0a0f1f;
+  transform: scale(1.12);
+  box-shadow: 0 0 20px #00eaff;
+}
